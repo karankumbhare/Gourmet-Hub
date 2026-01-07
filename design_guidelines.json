@@ -1,0 +1,158 @@
+{
+  "design_system": {
+    "typography": {
+      "font_family": {
+        "heading": "Playfair Display, serif",
+        "body": "Manrope, sans-serif",
+        "accent": "Caveat, cursive"
+      },
+      "scale": {
+        "h1": "text-5xl md:text-7xl font-bold tracking-tight leading-tight",
+        "h2": "text-4xl md:text-5xl font-semibold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-medium",
+        "body_large": "text-lg md:text-xl leading-relaxed",
+        "body_default": "text-base leading-relaxed text-muted-foreground",
+        "caption": "text-sm font-medium tracking-wide uppercase text-muted-foreground"
+      }
+    },
+    "colors": {
+      "theme": "light",
+      "palette": {
+        "primary": {
+          "DEFAULT": "#2C5F2D",
+          "foreground": "#FFFFFF",
+          "description": "Deep Forest Green - evokes freshness, nature, and quality"
+        },
+        "secondary": {
+          "DEFAULT": "#F4EBD0",
+          "foreground": "#1A1A1A",
+          "description": "Warm Cream/Beige - creates a welcoming, organic background"
+        },
+        "accent": {
+          "DEFAULT": "#D4A373",
+          "foreground": "#FFFFFF",
+          "description": "Soft Earthy Gold - for highlights and subtle emphasis"
+        },
+        "background": "#FAFAF9",
+        "foreground": "#1C1917",
+        "muted": "#F5F5F4",
+        "border": "#E7E5E4"
+      }
+    },
+    "spacing": {
+      "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+      "section_padding": "py-20 md:py-32",
+      "element_gap": "gap-8 md:gap-12"
+    },
+    "visual_enhancers": {
+      "radius": "rounded-2xl",
+      "shadows": {
+        "card": "shadow-[0_2px_8px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.08)] transition-shadow duration-300",
+        "button": "shadow-md hover:shadow-lg"
+      },
+      "glassmorphism": "bg-white/80 backdrop-blur-md border border-white/20",
+      "gradients": "None. Use solid, rich colors or subtle textures."
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 rounded-full px-8 py-6 text-lg font-medium transition-all duration-300 hover:-translate-y-1",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 rounded-full px-8 py-6 text-lg font-medium",
+      "outline": "border-2 border-primary text-primary hover:bg-primary hover:text-white rounded-full px-8 py-6 text-lg font-medium transition-colors"
+    },
+    "cards": {
+      "feature": "bg-white p-8 rounded-2xl border border-border/50 hover:border-primary/20 transition-colors group",
+      "menu_item": "flex justify-between items-start gap-4 p-4 hover:bg-muted/50 rounded-lg transition-colors cursor-default"
+    },
+    "inputs": {
+      "default": "h-12 rounded-lg border-input bg-background px-4 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    }
+  },
+  "layout_strategies": {
+    "hero_section": {
+      "type": "split_screen_or_full_bg",
+      "description": "Immersive hero with high-quality background image, centered text content with glassmorphism backing or split screen with large typography on left and image on right.",
+      "structure": "relative h-[90vh] flex items-center justify-center overflow-hidden"
+    },
+    "bento_grid": {
+      "type": "asymmetrical",
+      "classes": "grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 auto-rows-[300px]",
+      "items": [
+        "col-span-1 md:col-span-2 row-span-2 (Hero Feature)",
+        "col-span-1 row-span-1 (Secondary)",
+        "col-span-1 row-span-1 (Tertiary)"
+      ]
+    },
+    "menu_section": {
+      "type": "tabbed_list",
+      "description": "Clean text-based list with categories as tabs. Minimalist price alignment. Optional small thumbnails."
+    }
+  },
+  "assets": {
+    "images": {
+      "hero": {
+        "url": "https://images.unsplash.com/photo-1762087577613-978bf9066d39?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Modern bright restaurant interior with greenery",
+        "usage": "Main Hero Background"
+      },
+      "ambience": [
+        {
+          "url": "https://images.unsplash.com/photo-1760431194368-f3983572c505?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Outdoor seating area",
+          "usage": "Location/About Section"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1741705407719-511609581dd1?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Warm interior details",
+          "usage": "Feature Pod Background"
+        }
+      ],
+      "food": [
+        {
+          "url": "https://images.unsplash.com/photo-1735190093631-d66ecd1bc433?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Gourmet food spread",
+          "usage": "Menu Header / Featured Dish"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1541401154946-62f8d84bd284?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Food and wine pairing",
+          "usage": "Gallery / Events"
+        }
+      ],
+      "people": [
+        {
+          "url": "https://images.unsplash.com/photo-1578496780896-7081cc23c111?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Happy family dining",
+          "usage": "Testimonials / Family Section"
+        },
+        {
+          "url": "https://images.unsplash.com/photo-1681936488318-d7607d5472cd?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Group of friends dining",
+          "usage": "Reservations CTA"
+        }
+      ]
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px, rounded caps"
+    }
+  },
+  "motion": {
+    "libraries": ["framer-motion"],
+    "guidelines": {
+      "page_transition": "initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -20 }} transition={{ duration: 0.5 }}",
+      "hover_lift": "whileHover={{ y: -5 }} transition={{ type: 'spring', stiffness: 300 }}",
+      "stagger_children": "variants={{ hidden: { opacity: 0 }, show: { opacity: 1, transition: { staggerChildren: 0.1 } } }}"
+    }
+  },
+  "universal_guidelines": [
+    "Do not use generic gradients. Use solid colors or subtle noise textures.",
+    "Ensure all text has sufficient contrast (APCA/WCAG AA).",
+    "Use 'Playfair Display' ONLY for Headings (h1, h2, h3). Use 'Manrope' for everything else.",
+    "Buttons must be pill-shaped (rounded-full).",
+    "Images must have 'object-cover' and proper aspect ratios.",
+    "Use Shadcn components for complex interactive elements (Dialog, Form, Select, etc.) but style them to match the theme.",
+    "Add 'data-testid' to all interactive elements."
+  ],
+  "instructions_to_main_agent": "You are building a Marketing + E-commerce site. Focus on the 'Vibe'. The site should feel like a breath of fresh air. Use the provided image URLs. Implement the 'Bento Grid' for the features section. Use the 'Split Screen' or 'Full Background' strategy for the Hero. Ensure the 'Menu' page is clean and easy to read."
+}
